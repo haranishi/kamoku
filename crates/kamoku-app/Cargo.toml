@@ -35,7 +35,7 @@ js-sys = "=0.3.106"
 
 [dev-dependencies]
 # 保存層と同じ版（新しいクレートは増えない）。別の接続から失敗を起こす試験だけで使う。
-rusqlite = { version = "0.41.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 tempfile = "3.27.0"
 
 [lints]
