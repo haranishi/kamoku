@@ -1,8 +1,8 @@
 # kamoku（科目）
 
-自分のパソコンの中だけで帳簿をつける、日本の個人事業主のための会計ソフトです。ブラウザで開く画面と、追記だけの台帳を持ち、データはSQLiteのファイル1つに入ります。Rustで作るオープンソースで、いまは **最初のアルファ版（作業中）** です。
+> **移転しました / Moved：** このリポジトリは [haranishi/oss-apps の `apps/kamoku/`](https://github.com/haranishi/oss-apps/tree/main/apps/kamoku) へ移しました（2026年12月）。開発と、Issue・PR の受け付けは移転先で続けます。ここは、それまでの記録として読み取り専用で残しています。 Development continues in [haranishi/oss-apps](https://github.com/haranishi/oss-apps/tree/main/apps/kamoku); this repository is kept as a read-only record.
 
-[![CI](https://github.com/haranishi/kamoku/actions/workflows/ci.yml/badge.svg)](https://github.com/haranishi/kamoku/actions/workflows/ci.yml)
+自分のパソコンの中だけで帳簿をつける、日本の個人事業主のための会計ソフトです。ブラウザで開く画面と、追記だけの台帳を持ち、データはSQLiteのファイル1つに入ります。Rustで作るオープンソースで、いまは **最初のアルファ版（作業中）** です。
 
 ![ホーム画面（合成データ）](docs/images/home.png)
 
